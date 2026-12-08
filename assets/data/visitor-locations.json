@@ -21,6 +21,13 @@
       "label": "Hubei, People's Republic of China"
     },
     {
+      "country": "FI",
+      "region": "FI-18",
+      "latitude": 60.418,
+      "longitude": 24.848,
+      "label": "Uusimaa, Finland"
+    },
+    {
       "country": "GB",
       "latitude": 54.403,
       "longitude": -2.116,
