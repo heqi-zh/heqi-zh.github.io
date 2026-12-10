@@ -117,6 +117,13 @@
       "latitude": 36.75,
       "longitude": -119.591,
       "label": "California, United States of America"
+    },
+    {
+      "country": "US",
+      "region": "US-NY",
+      "latitude": 43.199,
+      "longitude": -75.324,
+      "label": "New York, United States of America"
     }
   ]
 }
