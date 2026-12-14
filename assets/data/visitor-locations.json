@@ -41,6 +41,13 @@
     },
     {
       "country": "HK",
+      "region": "HK-X06~",
+      "latitude": 22.327,
+      "longitude": 114.19,
+      "label": "Kowloon City, Hong Kong"
+    },
+    {
+      "country": "HK",
       "region": "HK-X12~",
       "latitude": 22.351,
       "longitude": 114.14,
