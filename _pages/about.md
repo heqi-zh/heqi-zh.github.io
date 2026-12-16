@@ -36,7 +36,10 @@ I am currently seeking **industry internships** and **PhD opportunities** in **3
 
 <p class="publication-note"><sup>†</sup> Corresponding author.</p>
 
-<div class="publication-entry publication-entry--text-only">
+<div class="publication-entry">
+  <a class="publication-entry__preview" href="https://github.com/heqi-zh/Gabor-SDF" aria-label="Open the Gabor-SDF project repository">
+    <img src="images/gabor-sdf-preview.jpg" alt="Concept illustration of a LiDAR point cloud blending into a surface with Gabor waves" width="640" height="360" loading="lazy">
+  </a>
   <div class="publication-entry__details" markdown="1">
 
 <div class="entry-header">
