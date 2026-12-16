@@ -192,6 +192,10 @@ body {
     gap: 1.5rem;
     margin: 1.25rem 0;
 
+    &--text-only {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
     &__preview {
         display: block;
         overflow: hidden;

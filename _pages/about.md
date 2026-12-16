@@ -26,6 +26,7 @@ I am currently seeking **industry internships** and **PhD opportunities** in **3
 
 # News
 
+- **[Dec 2026]** One paper ([Gabor-SDF](https://github.com/heqi-zh/Gabor-SDF)) has been accepted by *IEEE Robotics and Automation Letters (RA-L)*.
 - **[May 2026]** One paper ([FAR-RIO](https://ieeexplore.ieee.org/abstract/document/11474877/)) has been accepted by *IEEE Robotics and Automation Letters (RA-L)*.
 - **[Feb 2026]** One paper ([EasyColor](https://ieeexplore.ieee.org/abstract/document/11373843)) has been accepted by *IEEE Robotics and Automation Letters (RA-L)*.
 
@@ -34,6 +35,20 @@ I am currently seeking **industry internships** and **PhD opportunities** in **3
 # Publications
 
 <p class="publication-note"><sup>†</sup> Corresponding author.</p>
+
+<div class="publication-entry publication-entry--text-only">
+  <div class="publication-entry__details" markdown="1">
+
+<div class="entry-header">
+  <div class="entry-date"><time datetime="2026-12">Dec 2026</time></div>
+  <h3 class="entry-title">Gabor-SDF: LiDAR-Visual Photorealistic Robotic Mapping via Neural Gabor Splatting and Signed Distance Field</h3>
+</div>
+
+*IEEE Robotics and Automation Letters (RA-L)* · Accepted<br>
+[Project Repository](https://github.com/heqi-zh/Gabor-SDF)
+
+  </div>
+</div>
 
 <div class="publication-entry">
   <a class="publication-entry__preview" href="https://ieeexplore.ieee.org/abstract/document/11474877/" aria-label="Read the FAR-RIO paper on IEEE Xplore">
